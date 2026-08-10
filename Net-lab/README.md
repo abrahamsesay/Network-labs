@@ -19,3 +19,14 @@ This repository contains my software engineering and networking practice.
 - Python
 - APIs
 - Network automation
+
+## Software Engineering Refresh
+
+I am refreshing my software engineering skills with a focus on:
+
+- Git and GitHub
+- Python
+- APIs
+- SQL
+- Linux
+- Network automation
